@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "Replication code: Placebo-Adjusted Estimation of Single-Event Variance from Option Term Structures"
+type: software
+authors:
+  - family-names: Kim
+    given-names: Namhyoung
+    affiliation: "Department of Applied Statistics, Gachon University"
+    orcid: "https://orcid.org/0000-0002-0890-9812"
+date-released: 2026-12-27
+preferred-citation:
+  type: unpublished
+  title: "Placebo-Adjusted Estimation of Single-Event Variance from Option Term Structures: Evidence from KOSPI 200 and S&P 500 Options"
+  authors:
+    - family-names: Kim
+      given-names: Namhyoung
+      orcid: "https://orcid.org/0000-0002-0890-9812"
+  year: 2026
