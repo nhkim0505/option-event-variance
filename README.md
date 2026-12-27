@@ -57,7 +57,7 @@ Sections, tables, and figures whose numbers begin with S are in the Supplementar
 | Table 6 | `kospi/table6_excess_and_premium.py`, `kospi/group_means.py` | `table6.csv`, `table6_groups.csv` |
 | Table 7 | `kospi/table7_premium_measures.py` | `table7.csv` |
 | Table 8 | `kospi/table8_and_iv_change.py`, `kospi/estimator_properties.py`, `kospi/grid_auc_differences.py` | `table8.csv`, `grid_factors.csv` (factors and interquartile range), `grid_auc_differences.csv` |
-| Table 9 and Section 6.7 | `spx/table9_tableS5.py`, `spx/spx_market_comparison.py` | `spx_pairs.csv`, `spx_market_difference.csv`, `spx_market_difference_loyo.csv`, `spx_premium.csv`, `spx_direct_and_slopes.csv`, `spx_alldays.csv` |
+| Table 9 and Section 6.7 | `spx/table9_tableS5.py`, `spx/spx_market_comparison.py`, `spx/fomc_index_variance.py` | `spx_pairs.csv`, `spx_market_difference.csv`, `spx_market_difference_loyo.csv`, `spx_premium.csv`, `spx_direct_and_slopes.csv`, `spx_alldays.csv`, `fomc_index_variance.csv` |
 | Table 10 | summary of Tables 5 to 9, S1, S3, and S5 and Sections S4, S5, S6, and S10 | |
 | Figures 1 to 4 and S1 | `kospi/figures.py` | `figures/` |
 | Shape of the term structure on placebo eves (Section 3.2) | `kospi/estimator_properties.py` | log |
@@ -77,7 +77,7 @@ Sections, tables, and figures whose numbers begin with S are in the Supplementar
 | Section S6 | `kospi/all_trading_days.py`, `kospi/events_on_the_eve.py`, `kospi/group_means.py` | `all_trading_days.csv`, logs |
 | Table S4 (Section S7) | `kospi/tableS2_tableS4_windows.py` | `tableS4.csv` |
 | Section S8 | `kospi/volatility_controls.py` | `volatility_controls.csv` |
-| Section S10 | `kospi/straddles.py`, `kospi/straddles_in_variance_units.py`, `kospi/straddles_earnings.py`, `kospi/leave_one_year_out.py` | `straddle_summary.csv`, logs |
+| Section S10 | `kospi/straddles.py`, `kospi/straddles_in_variance_units.py`, `kospi/straddles_earnings.py`, `kospi/leave_one_year_out.py` | `straddle_summary.csv`, logs (block-bootstrap interval: `logs/straddles_in_variance_units.txt`) |
 | Table S5 and Section S11 | `spx/table9_tableS5.py`, `spx/spx_checks.py`, `spx/spx_placebo_slope.py`, `spx/spx_simulation.py` | `spx_*.csv`, logs |
 | Table S6 and Section S12 | `kospi/rate_shocks.py`, `kospi/tableS6_rate_news.py`, `kospi/us_vs_bok.py` | `tableS6.csv`, `bok_decisions.csv`, log |
 

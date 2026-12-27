@@ -1,0 +1,6 @@
+Expiries dropped for quote errors: 13 (2 days): {datetime.date(2025, 2, 19): 12, datetime.date(2025, 4, 10): 1}
+      sample  n  measure   spx  kospi  difference     lo     hi  spx_median  kospi_median  median_ratio_of_a
+         all 34  implied 0.998 -0.172      -1.170 -2.282 -0.368       0.498         0.147              1.399
+         all 34 realized 0.557  0.091      -0.466 -1.951  0.650       0.180         0.061              1.399
+without 2026 31  implied 1.052  0.373      -0.679 -1.061 -0.260       0.490         0.161              1.345
+without 2026 31 realized 0.568  0.627       0.059 -0.372  0.539       0.174         0.078              1.345

@@ -55,6 +55,7 @@ SPX = [
     "spx_placebo_slope",
     "spx_market_comparison",
     "spx_simulation",
+    "fomc_index_variance",
 ]
 
 parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)

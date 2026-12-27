@@ -1,1 +1,2 @@
 n 315  event minus placebo (normal-day units) -0.068 [-0.342, 0.201]
+n 315  event minus placebo (share of the premium) -0.0369, block bootstrap over calendar months [-0.0836, 0.0061]
