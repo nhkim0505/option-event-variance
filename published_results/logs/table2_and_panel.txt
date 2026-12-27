@@ -1,0 +1,17 @@
+events: 930, scheduled with a reaction day: 926
+segment        A   B   C
+event_type              
+BOK          106  31  27
+FOMC          78  30  27
+CPI          117  46  40
+NFP          117  46  40
+SSG           39  16  13
+SSF           39  16  13
+HYX           39  16  13
+KR_ELECTION    7   3   3
+US_ELECTION    2   1   1
+
+trading days: 4176, 2010-01-04 to 2026-12-18
+date-expiry observations: 11336, median at-the-money volatility: 16.7%
+mean ratio of the forward to the index close: 1.000
+mean number of expiries within 30 trading days: {'A': 1.5, 'B': 2.2, 'C': 3.2}

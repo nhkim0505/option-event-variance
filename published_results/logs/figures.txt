@@ -1,0 +1,11 @@
+saved Figure_1.pdf
+Figure 1 example: event 2024-04-05 k=0.68 / placebo 2024-03-15 k=0.01
+saved Figure_2.pdf
+          N1    N2
+segment           
+A        8.0  29.0
+B        2.0  21.0
+C        1.0   4.0
+saved Figure_3.pdf
+saved Figure_4.pdf
+saved Figure_S1.pdf

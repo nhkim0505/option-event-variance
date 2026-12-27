@@ -1,0 +1,21 @@
+observations 4774, dates 1776 (2019-09-23 to 2026-12-18)
+event_type  theta     lo     hi  random_mean  random_p5  random_p95  rates_not_divided_by_maturity
+       NFP  0.320  0.214  0.455       -0.030     -0.104       0.045                          0.476
+      FOMC  0.323  0.201  0.457        0.008     -0.063       0.075                          0.378
+       CPI  0.311  0.228  0.404        0.001     -0.067       0.074                          0.370
+       SSG  0.394  0.194  0.660       -0.003     -0.147       0.161                          0.229
+       BOK -0.087 -0.164 -0.013        0.008     -0.068       0.087                         -0.092
+       HYX -0.056 -0.173  0.100        0.003     -0.108       0.129                         -0.087
+       SSF -0.116 -0.256  0.053        0.005     -0.091       0.111                         -0.132
+
+simulated means and standard deviations, true values = theta
+event_type  theta  sim_divided_mean  sim_divided_sd  sim_not_divided_mean  sim_not_divided_sd
+       NFP  0.320             0.291           0.042                 0.349               0.070
+      FOMC  0.323             0.297           0.039                 0.335               0.056
+       CPI  0.311             0.265           0.034                 0.302               0.049
+       SSG  0.394             0.356           0.068                 0.399               0.103
+       BOK -0.087            -0.084           0.031                -0.097               0.042
+       HYX -0.056            -0.057           0.050                -0.070               0.065
+       SSF -0.116            -0.096           0.048                -0.121               0.070
+
+net of later events: slope for events 0.46, placebo days 0.29, across event types 0.62, premium 0.13

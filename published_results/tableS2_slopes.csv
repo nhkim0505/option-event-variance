@@ -1,0 +1,5 @@
+window,n_event,n_placebo,events,events_ci,placebo,placebo_ci,across_types,across_types_ci,events_minus_placebo,events_minus_placebo_ci
+day before the event,253,820,0.207,"[0.08, 0.34]",0.267,"[0.19, 0.33]",0.077,"[-0.16, 0.34]",-0.06,"[-0.19, 0.08]"
+reaction day,315,877,0.429,"[0.23, 0.61]",0.288,"[0.20, 0.36]",0.534,"[0.26, 0.81]",0.14,"[-0.06, 0.32]"
+day after the event,263,876,0.313,"[0.17, 0.45]",0.195,"[0.11, 0.27]",0.139,"[-0.06, 0.40]",0.118,"[-0.05, 0.30]"
+"reaction day, k estimated one day earlier",301,820,0.318,"[0.16, 0.46]",0.131,"[0.06, 0.19]",0.538,"[0.23, 0.87]",0.187,"[0.03, 0.34]"

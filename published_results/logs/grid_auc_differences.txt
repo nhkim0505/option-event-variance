@@ -1,0 +1,8 @@
+segment C: 149 events, 389 placebo eves
+            grid   auc  minus_monthly    lo    hi
+             all 0.695          0.155 0.097 0.214
+without Thursday 0.637          0.096 0.040 0.154
+  without Monday 0.709          0.169 0.115 0.227
+    monthly only 0.540          0.000 0.000 0.000
+segment A: AUC 0.562 [0.53, 0.60]
+segments B and C: AUC 0.698 [0.67, 0.73]

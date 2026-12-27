@@ -1,0 +1,39 @@
+[1] Noise on placebo days: s.d. of y with squared returns 1.57, with RV 0.76 (variance ratio 0.24), correlation 0.54
+    mean y on placebo days: squared returns 0.07, RV -0.09
+
+[2] Realized excess on implied excess
+event_type   n  mean_k  mean_kx  r2_gamma  r2_se  r2_r2   rv_c  rv_gamma  rv_se  rv_p_g0  rv_p_g1  rv_r2
+       BOK  52   0.024   -0.069     0.562  0.254  0.067 -0.082     0.227  0.126    0.073    0.000  0.058
+      FOMC  34   0.363    0.221    -0.452  0.380  0.029  0.336     0.602  0.212    0.004    0.060  0.100
+       CPI  76   0.412    0.451     0.783  0.339  0.117  0.098     0.458  0.209    0.029    0.010  0.112
+       NFP  83   0.716    0.793     0.353  0.308  0.025 -0.030     0.543  0.166    0.001    0.006  0.184
+       SSG  29   0.547    0.667     0.421  0.692  0.033  0.166     0.103  0.168    0.540    0.000  0.016
+       SSF  13   0.234    0.261    -0.327  0.386  0.032 -0.122    -0.287  0.237    0.226    0.000  0.142
+       HYX  28   0.277    0.236     0.429  0.177  0.069  0.172     0.321  0.169    0.057    0.000  0.101
+       ALL 315   0.416    0.423     0.468  0.161  0.050  0.067     0.429  0.087    0.000    0.000  0.127
+
+[3] Implied excess, realized excess, and premium
+event_type   n  mean_kx  rv_excess_real  rv_excess_p  rv_prem  rv_lo  rv_hi  r2_prem  r2_lo  r2_hi  overnight_share_med
+       BOK  52   -0.069          -0.097        0.911    0.029 -0.152  0.202   -0.010 -0.347  0.292                0.238
+      FOMC  34    0.221           0.469        0.005   -0.248 -0.666  0.111    0.153 -0.521  0.741                0.523
+       CPI  76    0.451           0.305        0.009    0.146 -0.135  0.423    0.081 -0.378  0.474                0.458
+       NFP  83    0.793           0.399        0.001    0.393  0.120  0.664    0.277 -0.233  0.768                0.247
+       SSG  29    0.667           0.235        0.023    0.432  0.059  0.786    0.160 -0.585  0.805                0.434
+       SSF  13    0.261          -0.197        0.966    0.459  0.051  0.846    0.539 -0.075  1.122                0.090
+       HYX  28    0.236           0.247        0.089   -0.011 -0.453  0.426   -0.132 -0.799  0.447                0.267
+       ALL 315    0.423           0.249        0.000    0.175  0.049  0.297    0.133 -0.084  0.336                0.324
+
+Median overnight share on placebo days: 0.26
+
+[4] Regression with volatility controls (s.e. clustered by month)
+                  coef                                                                       p                                                            
+model      implied (k) realized (RV) premium (k - RV) premium (k - squared return) implied (k) realized (RV) premium (k - RV) premium (k - squared return)
+event_type                                                                                                                                                
+BOK              0.023        -0.071            0.095                        0.061       0.804         0.474            0.317                        0.745
+FOMC             0.420         0.510           -0.090                        0.292       0.000         0.020            0.684                        0.368
+CPI              0.467         0.304            0.162                        0.091       0.000         0.029            0.292                        0.704
+NFP              0.645         0.308            0.336                        0.168       0.000         0.027            0.040                        0.582
+SSG              0.593         0.203            0.389                        0.167       0.000         0.089            0.030                        0.637
+SSF              0.442        -0.074            0.517                        0.586       0.000         0.543            0.005                        0.068
+HYX              0.372         0.310            0.062                       -0.006       0.021         0.102            0.775                        0.984
+ALL                NaN           NaN            0.209                          NaN         NaN           NaN            0.011                          NaN

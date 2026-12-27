@@ -1,0 +1,144 @@
+Expiries dropped for quote errors: 13 (2 days): {datetime.date(2025, 2, 19): 12, datetime.date(2025, 4, 10): 1}
+[1] Implied and realized excess variance and premium
+market event_type   n  n_placebo  n_exp  k_med  k_med_pl  p_mw  p_holm  implied  implied_lo  implied_hi  realized  realized_lo  realized_hi  premium  premium_lo  premium_hi  mde80
+   SPX        NFP  86        728   24.0  0.160    -0.215 0.000   0.000    0.402       0.295       0.508     0.375        0.193        0.566    0.027      -0.159       0.204  0.261
+   SPX        CPI  83        891   24.0  0.351    -0.239 0.000   0.000    0.617       0.468       0.771     0.553        0.300        0.836    0.064      -0.175       0.294  0.335
+   SPX       FOMC  54        413   24.5  0.304    -0.256 0.000   0.000    0.663       0.484       0.846     0.310        0.073        0.564    0.353       0.120       0.554  0.309
+   SPX U.S. three 223        901   24.0  0.262    -0.240 0.000     NaN    0.545       0.437       0.659     0.425        0.275        0.585    0.120      -0.012       0.247  0.189
+ KOSPI        NFP  83        475    2.0  0.589    -0.156 0.000   0.000    0.793       0.583       1.010     0.390        0.140        0.681    0.403       0.090       0.696  0.430
+ KOSPI        CPI  76        635    2.0  0.312    -0.152 0.000   0.000    0.451       0.276       0.648     0.299        0.036        0.575    0.152      -0.130       0.443  0.412
+ KOSPI       FOMC  34        262    3.0  0.203    -0.119 0.000   0.002    0.221       0.012       0.434     0.465        0.068        0.906   -0.244      -0.684       0.141  0.585
+ KOSPI        BOK  52        560    3.0 -0.063    -0.186 0.008   0.023   -0.069      -0.239       0.111    -0.097       -0.299        0.089    0.028      -0.157       0.225  0.274
+ KOSPI        SSG  29        629    3.0  0.428    -0.177 0.000   0.000    0.667       0.338       0.994     0.236       -0.004        0.500    0.431       0.060       0.789  0.520
+ KOSPI        SSF  13        516    3.0  0.404    -0.157 0.013   0.025    0.261      -0.016       0.539    -0.197       -0.449        0.047    0.458       0.036       0.866  0.587
+ KOSPI        HYX  28        480    3.0  0.020    -0.150 0.022   0.025    0.237      -0.130       0.668     0.242       -0.121        0.668   -0.005      -0.458       0.439  0.641
+ KOSPI U.S. three 193        653    3.0  0.355    -0.151 0.000     NaN    0.557       0.436       0.687     0.367        0.182        0.558    0.190      -0.019       0.392  0.298
+
+[1b] Without winsorizing
+market event_type  realized  realized_nw  premium  premium_nw  premium_nw_lo  premium_nw_hi
+   SPX        NFP     0.375        0.374    0.027       0.028         -0.159          0.204
+   SPX        CPI     0.553        0.646    0.064       0.057         -0.222          0.329
+   SPX       FOMC     0.310        0.338    0.353       0.350          0.060          0.591
+   SPX U.S. three     0.425        0.467    0.120       0.116         -0.035          0.258
+ KOSPI        NFP     0.390        0.638    0.403       0.109         -0.493          0.589
+ KOSPI        CPI     0.299        0.390    0.152      -0.021         -0.404          0.352
+ KOSPI       FOMC     0.465        0.490   -0.244      -0.381         -0.938          0.070
+ KOSPI        BOK    -0.097       -0.100    0.028      -0.094         -0.413          0.181
+ KOSPI        SSG     0.236        0.226    0.431       0.340         -0.100          0.739
+ KOSPI        SSF    -0.197       -0.203    0.458       0.439          0.007          0.861
+ KOSPI        HYX     0.242        0.253   -0.005      -0.123         -0.623          0.365
+ KOSPI U.S. three     0.367        0.515    0.190      -0.029         -0.365          0.280
+
+[2] Realized excess on the day before and the day after
+market event_type  realized_m1  realized_m1_lo  realized_m1_hi  realized  realized_p1  realized_p1_lo  realized_p1_hi
+   SPX        NFP       -0.004          -0.175           0.175     0.375       -0.095             NaN             NaN
+   SPX        CPI       -0.025          -0.198           0.180     0.553        0.019             NaN             NaN
+   SPX       FOMC       -0.062          -0.310           0.241     0.310        0.426           0.155           0.703
+   SPX U.S. three       -0.026          -0.141           0.107     0.425        0.073             NaN             NaN
+ KOSPI        NFP        0.064          -0.120           0.266     0.390        0.191             NaN             NaN
+ KOSPI        CPI        0.036          -0.121           0.203     0.299       -0.026             NaN             NaN
+ KOSPI       FOMC       -0.398          -0.580          -0.217     0.465       -0.028             NaN             NaN
+ KOSPI        BOK       -0.197          -0.398           0.020    -0.097       -0.184             NaN             NaN
+ KOSPI        SSG        0.266          -0.002           0.576     0.236        0.170             NaN             NaN
+ KOSPI        SSF       -0.234          -0.434          -0.018    -0.197       -0.131          -0.473           0.244
+ KOSPI        HYX        0.031          -0.228           0.304     0.242        0.130          -0.203           0.514
+ KOSPI U.S. three       -0.029          -0.141           0.098     0.367        0.067             NaN             NaN
+
+[3] Premium without subtracting placebo days, and the same measure on placebo days
+market event_type  raw_premium_event  raw_premium_placebo  premium
+   SPX        NFP              0.078                0.050    0.027
+   SPX        CPI             -0.008               -0.072    0.064
+   SPX       FOMC              0.320               -0.033    0.353
+   SPX U.S. three              0.105               -0.015    0.120
+ KOSPI        NFP              0.448                0.045    0.403
+ KOSPI        CPI              0.165                0.013    0.152
+ KOSPI       FOMC             -0.011                0.233   -0.244
+ KOSPI        BOK              0.192                0.164    0.028
+ KOSPI        SSG              0.394               -0.037    0.431
+ KOSPI        SSF              0.520                0.062    0.458
+ KOSPI        HYX              0.069                0.075   -0.005
+ KOSPI U.S. three              0.256                0.065    0.190
+
+[4] Releases measured in both markets: KOSPI - SPX
+event_type   n  implied_spx  implied_kospi  implied_diff  implied_diff_lo  implied_diff_hi  realized_spx  realized_kospi  realized_diff  realized_diff_lo  realized_diff_hi
+       NFP  83        0.402          0.793         0.391            0.154            0.635         0.379           0.390          0.011            -0.254             0.289
+       CPI  76        0.575          0.451        -0.125           -0.276            0.034         0.557           0.299         -0.259            -0.558             0.016
+      FOMC  34        0.835          0.221        -0.614           -0.834           -0.386         0.491           0.465         -0.027            -0.426             0.393
+U.S. three 193        0.546          0.557         0.011           -0.129            0.159         0.469           0.367         -0.102            -0.285             0.073
+  slope with type fixed effects  implied: KOSPI on SPX: 0.574 (s.e. 0.111, n=193)
+  slope with type fixed effects  realized: KOSPI on SPX: 0.500 (s.e. 0.092, n=193)
+  slope with type fixed effects  KOSPI realized on SPX implied: 0.443 (s.e. 0.168, n=193)
+  slope with type fixed effects  SPX realized on SPX implied: 0.856 (s.e. 0.126, n=193)
+
+[5] Falsification: Korean events in S&P 500 options
+             market event_type  n  n_placebo  n_exp  k_med  k_med_pl  p_mw  p_holm  implied  implied_lo  implied_hi  realized  realized_lo  realized_hi  premium  premium_lo  premium_hi  mde80
+SPX (Korean events)        BOK 53        812   24.0 -0.194    -0.225 0.212   0.635    0.145       0.020       0.284     0.083       -0.126        0.322    0.061      -0.124       0.227  0.251
+SPX (Korean events)        SSG 20        639   27.0 -0.415    -0.283 0.736   0.736    0.040      -0.173       0.308     0.190       -0.233        0.707   -0.151      -0.504       0.145  0.464
+SPX (Korean events)        SSF 26        626   24.0  0.002    -0.204 0.008   0.033    0.254       0.075       0.446     0.266       -0.065        0.614   -0.012      -0.393       0.356  0.540
+SPX (Korean events)        HYX 19        586   25.0 -0.125    -0.279 0.298   0.635   -0.068      -0.219       0.069    -0.039       -0.305        0.298   -0.029      -0.359       0.234  0.427
+
+[5b] Event variance by type from all trading days
+market  event_type  theta     lo     hi  n_dates
+   SPX         NFP  0.374  0.271  0.475     1819
+   SPX         CPI  0.562  0.414  0.717     1819
+   SPX        FOMC  0.833  0.649  1.014     1819
+   SPX US_ELECTION  4.723  3.129  8.167     1819
+ KOSPI         SSG  0.404  0.209  0.627     1771
+ KOSPI         BOK -0.083 -0.154 -0.006     1771
+ KOSPI         NFP  0.326  0.225  0.424     1771
+ KOSPI         CPI  0.312  0.214  0.396     1771
+ KOSPI         HYX -0.052 -0.162  0.097     1771
+ KOSPI        FOMC  0.327  0.193  0.463     1771
+ KOSPI         SSF -0.117 -0.251  0.031     1771
+ KOSPI KR_ELECTION  0.308 -0.203  0.935     1771
+
+[6] Robustness (SPX)
+                                                  variant event_type   n  n_exp  k_med  k_med_pl  p_mw  implied  implied_lo  implied_hi  realized  premium  premium_lo  premium_hi
+                                        Main (step terms)        NFP  86   24.0  0.160    -0.215 0.000    0.402       0.295       0.508     0.375    0.027      -0.159       0.204
+                                        Main (step terms)        CPI  83   24.0  0.351    -0.239 0.000    0.618       0.468       0.774     0.558    0.061      -0.181       0.292
+                                        Main (step terms)       FOMC  54   24.5  0.304    -0.256 0.000    0.663       0.484       0.846     0.311    0.352       0.115       0.555
+                                        Main (step terms) U.S. three 223   24.0  0.262    -0.240 0.000    0.546       0.438       0.660     0.427    0.118      -0.015       0.246
+                                      Main-text estimator        NFP  86   24.0 -0.405    -0.741 0.012    0.379       0.102       0.654     0.340    0.039      -0.245       0.310
+                                      Main-text estimator        CPI  83   24.0 -0.472    -0.817 0.005    0.527       0.236       0.824     0.521    0.006      -0.283       0.289
+                                      Main-text estimator       FOMC  54   24.5  0.292    -0.807 0.000    0.909       0.493       1.303     0.343    0.566       0.199       0.881
+                                      Main-text estimator U.S. three 223   24.0 -0.337    -0.827 0.000    0.562       0.338       0.780     0.408    0.154      -0.044       0.339
+                    Main-text estimator, KOSPI maturities        NFP  75    3.0 -0.137    -0.499 0.005    0.374       0.078       0.678     0.367    0.008      -0.298       0.297
+                    Main-text estimator, KOSPI maturities        CPI  81    2.0  0.125    -0.474 0.000    0.745       0.525       0.986     0.564    0.181      -0.086       0.444
+                    Main-text estimator, KOSPI maturities       FOMC  54    3.0  0.453    -0.381 0.000    1.048       0.779       1.317     0.376    0.672       0.411       0.911
+                    Main-text estimator, KOSPI maturities U.S. three 210    3.0  0.159    -0.481 0.000    0.691       0.519       0.869     0.445    0.245       0.072       0.412
+Without days with another release before the first expiry        NFP  86   24.0  0.160    -0.215 0.000    0.402       0.295       0.508     0.375    0.027      -0.159       0.204
+Without days with another release before the first expiry        CPI  83   24.0  0.351    -0.239 0.000    0.618       0.468       0.774     0.558    0.061      -0.181       0.292
+Without days with another release before the first expiry       FOMC  53   25.0  0.293    -0.234 0.000    0.649       0.472       0.834     0.311    0.338       0.098       0.539
+Without days with another release before the first expiry U.S. three 222   24.0  0.258    -0.240 0.000    0.542       0.433       0.658     0.428    0.114      -0.021       0.243
+                                                    N<=20        NFP  86   20.0  0.194    -0.199 0.000    0.402       0.296       0.507     0.377    0.026      -0.161       0.203
+                                                    N<=20        CPI  83   20.0  0.352    -0.219 0.000    0.604       0.458       0.757     0.548    0.057      -0.182       0.286
+                                                    N<=20       FOMC  54   20.0  0.327    -0.235 0.000    0.664       0.489       0.843     0.309    0.355       0.123       0.557
+                                                    N<=20 U.S. three 223   20.0  0.255    -0.219 0.000    0.541       0.435       0.652     0.424    0.117      -0.014       0.244
+                                                    N<=10        NFP  86   10.0  0.219    -0.164 0.000    0.400       0.306       0.493     0.372    0.028      -0.158       0.201
+                                                    N<=10        CPI  83   10.0  0.330    -0.185 0.000    0.589       0.454       0.726     0.546    0.042      -0.199       0.270
+                                                    N<=10       FOMC  54   10.0  0.326    -0.196 0.000    0.626       0.467       0.790     0.285    0.341       0.118       0.538
+                                                    N<=10 U.S. three 223   10.0  0.288    -0.185 0.000    0.525       0.425       0.630     0.416    0.109      -0.022       0.233
+                                   Without one-day expiry        NFP  86   23.0  0.223    -0.285 0.000    0.417       0.252       0.577     0.382    0.035      -0.175       0.236
+                                   Without one-day expiry        CPI  83   23.0  0.289    -0.350 0.000    0.744       0.536       0.959     0.560    0.184      -0.083       0.446
+                                   Without one-day expiry       FOMC  54   23.5  0.484    -0.391 0.000    1.028       0.750       1.307     0.358    0.670       0.405       0.905
+                                   Without one-day expiry U.S. three 223   23.0  0.360    -0.356 0.000    0.687       0.533       0.843     0.443    0.244       0.081       0.397
+  Without releases that follow another release by one day        NFP  85   24.0  0.171    -0.215 0.000    0.405       0.297       0.513     0.385    0.020      -0.168       0.197
+  Without releases that follow another release by one day        CPI  82   24.0  0.332    -0.239 0.000    0.617       0.464       0.774     0.531    0.086      -0.148       0.314
+  Without releases that follow another release by one day       FOMC  49   25.0  0.250    -0.260 0.000    0.597       0.426       0.776     0.304    0.293       0.039       0.508
+  Without releases that follow another release by one day U.S. three 216   24.0  0.248    -0.240 0.000    0.529       0.423       0.640     0.422    0.107      -0.029       0.237
+                               Without February-June 2020        NFP  81   24.0  0.171    -0.215 0.000    0.410       0.298       0.521     0.359    0.051      -0.139       0.229
+                               Without February-June 2020        CPI  79   24.0  0.351    -0.239 0.000    0.627       0.474       0.787     0.580    0.047      -0.205       0.283
+                               Without February-June 2020       FOMC  53   25.0  0.315    -0.256 0.000    0.674       0.497       0.860     0.301    0.373       0.136       0.572
+                               Without February-June 2020 U.S. three 213   24.0  0.279    -0.240 0.000    0.556       0.443       0.675     0.427    0.130      -0.008       0.262
+                         From 2022-05-11 (daily expiries)        NFP  54   27.0  0.481    -0.173 0.000    0.567       0.434       0.706     0.522    0.045      -0.192       0.276
+                         From 2022-05-11 (daily expiries)        CPI  54   27.0  0.547    -0.171 0.000    0.873       0.697       1.052     0.810    0.062      -0.262       0.365
+                         From 2022-05-11 (daily expiries)       FOMC  36   27.0  0.447    -0.196 0.000    0.830       0.609       1.059     0.359    0.470       0.167       0.720
+                         From 2022-05-11 (daily expiries) U.S. three 144   27.0  0.510    -0.173 0.000    0.747       0.617       0.884     0.589    0.158      -0.014       0.329
+                                          2017-01~2019-09        NFP  33   17.0 -0.030    -0.165 0.021    0.089      -0.041       0.220     0.138   -0.048      -0.332       0.225
+                                          2017-01~2019-09        CPI  30   16.5 -0.310    -0.289 0.052    0.183       0.010       0.391    -0.028    0.211      -0.014       0.424
+                                          2017-01~2019-09       FOMC  19   17.0  0.110    -0.290 0.000    0.406       0.186       0.646     0.233    0.173      -0.133       0.453
+                                          2017-01~2019-09 U.S. three  82   17.0 -0.094    -0.289 0.000    0.197       0.092       0.302     0.099    0.098      -0.060       0.243
+                                        From January 2017        NFP 119   18.0  0.094    -0.202 0.000    0.315       0.225       0.405     0.309    0.006      -0.147       0.156
+                                        From January 2017        CPI 113   18.0  0.220    -0.248 0.000    0.504       0.381       0.631     0.389    0.115      -0.066       0.287
+                                        From January 2017       FOMC  73   19.0  0.250    -0.267 0.000    0.596       0.454       0.739     0.286    0.311       0.124       0.473
+                                        From January 2017 U.S. three 305   18.0  0.171    -0.250 0.000    0.452       0.364       0.543     0.333    0.119       0.012       0.219

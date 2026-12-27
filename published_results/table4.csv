@@ -1,0 +1,57 @@
+estimator,delta,events,mean_test,rank_test
+"Least squares, unrestricted",0.0,30,0.036,0.05
+"Least squares, unrestricted",0.0,80,0.0425,0.0525
+"Least squares, unrestricted",0.2,30,0.328,0.472
+"Least squares, unrestricted",0.2,80,0.651,0.8025
+"Least squares, unrestricted",0.35,30,0.757,0.8715
+"Least squares, unrestricted",0.35,80,0.982,0.998
+"Least squares, unrestricted",0.5,30,0.967,0.994
+"Least squares, unrestricted",0.5,80,1.0,1.0
+"Least squares, non-negative",0.0,30,0.0115,0.0495
+"Least squares, non-negative",0.0,80,0.023,0.052
+"Least squares, non-negative",0.2,30,0.1075,0.3985
+"Least squares, non-negative",0.2,80,0.2635,0.6885
+"Least squares, non-negative",0.35,30,0.303,0.81
+"Least squares, non-negative",0.35,80,0.697,0.996
+"Least squares, non-negative",0.5,30,0.7125,0.9795
+"Least squares, non-negative",0.5,80,0.9845,1.0
+Two shortest expiries,0.0,30,0.0215,0.052
+Two shortest expiries,0.0,80,0.034,0.053
+Two shortest expiries,0.2,30,0.2665,0.5875
+Two shortest expiries,0.2,80,0.553,0.902
+Two shortest expiries,0.35,30,0.6765,0.9305
+Two shortest expiries,0.35,80,0.9605,1.0
+Two shortest expiries,0.5,30,0.9325,0.9955
+Two shortest expiries,0.5,80,0.9995,1.0
+Segment C: Monthly + Thursday + Monday,0.0,30,0.0375,0.047
+Segment C: Monthly + Thursday + Monday,0.0,80,0.045,0.05
+Segment C: Monthly + Thursday + Monday,0.2,30,0.3565,0.419
+Segment C: Monthly + Thursday + Monday,0.2,80,0.6345,0.7375
+Segment C: Monthly + Thursday + Monday,0.35,30,0.7815,0.8425
+Segment C: Monthly + Thursday + Monday,0.35,80,0.9845,0.9935
+Segment C: Monthly + Thursday + Monday,0.5,30,0.967,0.9845
+Segment C: Monthly + Thursday + Monday,0.5,80,1.0,1.0
+Segment C: Monthly + Thursday,0.0,30,0.0435,0.045
+Segment C: Monthly + Thursday,0.0,80,0.0515,0.0565
+Segment C: Monthly + Thursday,0.2,30,0.279,0.314
+Segment C: Monthly + Thursday,0.2,80,0.4715,0.5725
+Segment C: Monthly + Thursday,0.35,30,0.6,0.6865
+Segment C: Monthly + Thursday,0.35,80,0.8765,0.9385
+Segment C: Monthly + Thursday,0.5,30,0.849,0.9035
+Segment C: Monthly + Thursday,0.5,80,0.993,0.9985
+Segment C: Monthly + Monday,0.0,30,0.04,0.043
+Segment C: Monthly + Monday,0.0,80,0.035,0.0415
+Segment C: Monthly + Monday,0.2,30,0.2525,0.3885
+Segment C: Monthly + Monday,0.2,80,0.453,0.6405
+Segment C: Monthly + Monday,0.35,30,0.547,0.747
+Segment C: Monthly + Monday,0.35,80,0.832,0.9565
+Segment C: Monthly + Monday,0.5,30,0.8165,0.9235
+Segment C: Monthly + Monday,0.5,80,0.985,0.9995
+Segment C: Monthly only,0.0,30,0.0185,0.052
+Segment C: Monthly only,0.0,80,0.0335,0.049
+Segment C: Monthly only,0.2,30,0.029,0.1155
+Segment C: Monthly only,0.2,80,0.076,0.171
+Segment C: Monthly only,0.35,30,0.064,0.195
+Segment C: Monthly only,0.35,80,0.132,0.324
+Segment C: Monthly only,0.5,30,0.0955,0.3075
+Segment C: Monthly only,0.5,80,0.234,0.5285

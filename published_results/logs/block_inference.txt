@@ -1,0 +1,27 @@
+iid drawn 2000
+month drawn 2000
+quarter drawn 2000
+Blocks: 88 months, 30 quarters / 321 events, 877 placebo eves / 2000 draws
+
+[1] Pricing by event type: AUC and p-values
+event_type  n   auc  p_mw  p_mw_holm  p_auc_block  p_auc_block_holm  p_auc_block_q     kx  kx_lo_block  kx_hi_block  p_kx_block  p_kx_block_holm
+       NFP 85 0.740 0.000      0.000        0.000             0.004          0.000  0.793        0.578        1.003       0.000            0.004
+       SSG 29 0.740 0.000      0.000        0.000             0.004          0.000  0.667        0.357        0.984       0.000            0.004
+       SSF 13 0.682 0.013      0.025        0.012             0.023          0.010  0.261       -0.019        0.532       0.074            0.276
+       CPI 77 0.687 0.000      0.000        0.000             0.004          0.000  0.451        0.276        0.625       0.000            0.004
+      FOMC 37 0.698 0.000      0.000        0.000             0.004          0.002  0.221       -0.016        0.403       0.069            0.276
+       HYX 28 0.613 0.022      0.025        0.020             0.023          0.005  0.236       -0.128        0.661       0.247            0.494
+       BOK 52 0.602 0.008      0.023        0.006             0.020          0.011 -0.069       -0.232        0.114       0.397            0.494
+
+[2] Main statistics: estimates and 95% CIs (iid, month blocks, quarter blocks), ratio of standard errors
+        stat group  estimate  lo_iid  hi_iid  lo_month  hi_month  lo_quarter  hi_quarter  p_month  se_ratio_month_iid
+        prem   NFP     0.393   0.097   0.684     0.071     0.680       0.066       0.701    0.014               1.004
+        prem   CPI     0.146  -0.138   0.448    -0.134     0.462      -0.101       0.441    0.283               1.016
+        prem  FOMC    -0.248  -0.708   0.106    -0.684     0.105      -0.685       0.105    0.179               0.955
+        prem   BOK     0.029  -0.184   0.242    -0.158     0.212      -0.166       0.236    0.754               0.904
+        prem   ALL     0.175   0.029   0.320     0.015     0.322       0.006       0.311    0.032               1.063
+    mz_slope   ALL     0.429   0.246   0.595     0.222     0.605       0.236       0.594    0.000               1.069
+us_minus_bok     k     0.626   0.396   0.826     0.408     0.817       0.366       0.855    0.000               0.970
+us_minus_bok     y     0.472   0.221   0.702     0.216     0.728       0.205       0.727    0.000               1.067
+
+Ratio of standard errors (month blocks / iid): median 0.97, range 0.82 to 1.07

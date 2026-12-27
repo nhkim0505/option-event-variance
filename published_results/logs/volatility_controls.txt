@@ -1,0 +1,16 @@
+Sample: events 321 placebo 877
+
+Regression of k (event coefficients = difference from placebo eves)
+                 coef                                                                              p                                                               
+model OLS no controls OLS volatility controls median regression, volatility controls OLS no controls OLS volatility controls median regression, volatility controls
+term                                                                                                                                                               
+BOK             0.059                   0.027                                  0.075           0.488                   0.772                                  0.443
+FOMC            0.386                   0.468                                  0.489           0.000                   0.000                                  0.000
+CPI             0.451                   0.463                                  0.424           0.000                   0.000                                  0.000
+NFP             0.767                   0.635                                  0.632           0.000                   0.000                                  0.000
+SSG             0.653                   0.593                                  0.834           0.000                   0.000                                  0.000
+SSF             0.296                   0.444                                  0.634           0.021                   0.000                                  0.000
+HYX             0.335                   0.375                                  0.267           0.075                   0.020                                  0.033
+liv30             NaN                  -0.670                                 -0.905             NaN                   0.017                                  0.000
+lrv5              NaN                   0.374                                  0.271             NaN                   0.000                                  0.000
+lrv22             NaN                   0.087                                  0.223             NaN                   0.345                                  0.000

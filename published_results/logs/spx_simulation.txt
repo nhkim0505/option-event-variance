@@ -1,0 +1,11 @@
+true implied event variance: {'NFP': 0.5, 'CPI': 0.7, 'FOMC': 1.0}  true realized: {'NFP': 0.5, 'CPI': 0.7, 'FOMC': 0.6}
+                                implied_mean  implied_std  realized_winsorized_mean  realized_winsorized_std  realized_not_winsorized_mean  realized_not_winsorized_std
+estimator           event_type                                                                                                                                         
+main-text estimator CPI                0.431        0.006                     0.570                    0.106                         0.654                        0.122
+                    FOMC               0.896        0.007                     0.521                    0.135                         0.576                        0.153
+                    NFP                0.564        0.005                     0.411                    0.121                         0.452                        0.139
+                    all                0.595        0.004                     0.497                    0.077                         0.557                        0.085
+step terms          CPI                0.700        0.004                     0.610                    0.115                         0.701                        0.133
+                    FOMC               0.999        0.003                     0.531                    0.144                         0.586                        0.162
+                    NFP                0.500        0.003                     0.441                    0.132                         0.486                        0.152
+                    all                0.695        0.002                     0.526                    0.083                         0.590                        0.092

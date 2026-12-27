@@ -1,0 +1,21 @@
+option rows 4426964
+option rows matched with the panel 1635060
+implied volatilities done
+  2010-01-04
+  2012-01-03
+  2014-01-10
+  2016-01-21
+  2018-02-05
+  2020-02-21
+  2022-03-02
+  2024-03-12
+  2026-04-03
+w_mf_raw   missing 0.000  median w/w_atm 1.158  (1st and 99th percentile: 0.790, 1.597)
+w_mf_liq   missing 0.000  median w/w_atm 1.158  (1st and 99th percentile: 0.805, 1.631)
+w_mf_corr  missing 0.000  median w/w_atm 1.154  (1st and 99th percentile: 0.975, 1.565)
+w_ssvi     missing 0.000  median w/w_atm 0.984  (1st and 99th percentile: 0.842, 1.347)
+      n_otm  n_liq  cover_lo  cover_hi
+prod                                  
+M      47.0   47.0      6.04      3.66
+WM     36.0   33.0      5.46      4.26
+WT     34.0   30.0      5.48      4.55

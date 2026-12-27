@@ -1,0 +1,53 @@
+window,statistic,estimate,ci,se
+reaction day,"implied, priced",0.5717861529386277,"[0.44, 0.69]",0.06373899174042356
+reaction day,"realized, priced",0.35625880054761444,"[0.18, 0.53]",0.08870353008969757
+reaction day,"premium, priced",0.21552735239101325,"[0.02, 0.41]",0.10070862213611805
+reaction day,"implied, other",0.06907969114045112,"[-0.09, 0.24]",0.08549068744573332
+reaction day,"realized, other",-0.007643384713674378,"[-0.22, 0.20]",0.10591491931857111
+reaction day,"premium, other",0.07672307585412552,"[-0.11, 0.26]",0.0954301932282522
+reaction day,"premium, all",0.1745470421753607,"[0.02, 0.33]",0.0789955585243868
+reaction day,"realized, priced - other",0.3639021852612888,"[0.11, 0.63]",0.13059844416456948
+reaction day,"slope across types, with placebo days",0.5339210731129759,"[0.26, 0.83]",0.1438814417971542
+reaction day,"slope across types, seven types",0.45525542417088743,"[0.08, 0.83]",0.1901098277942135
+reaction day,"slope across types, five types",0.0396070129463781,"[-0.75, 0.67]",0.36887565063145805
+reaction day,"slope across types, four priced types",-0.043634757116673334,"[-1.05, 0.70]",0.45199840047432543
+reaction day,slope within four priced types,0.44612983663044714,"[0.20, 0.66]",0.11898751746101134
+day before the event,"implied, priced",0.4859467943786103,"[0.31, 0.66]",0.08627259133584098
+day before the event,"realized, priced",-0.008483185095388358,"[-0.14, 0.12]",0.0659589254824262
+day before the event,"premium, priced",0.4944299794739987,"[0.30, 0.70]",0.1016680344562775
+day before the event,"implied, other",-0.05720764593692569,"[-0.27, 0.14]",0.10576467268848112
+day before the event,"realized, other",-0.15853010354001815,"[-0.35, 0.03]",0.09696764880151222
+day before the event,"premium, other",0.10132245760309246,"[-0.11, 0.30]",0.10334723160994953
+day before the event,"premium, all",0.3810036984598637,"[0.22, 0.54]",0.08404380383472425
+day before the event,"realized, priced - other",0.15004691844462978,"[-0.06, 0.35]",0.10519184846140671
+day before the event,"slope across types, with placebo days",0.07733936775834277,"[-0.16, 0.34]",0.12832599545747547
+day before the event,"slope across types, seven types",0.2287198344654979,"[-0.10, 0.53]",0.16005335291189343
+day before the event,"slope across types, five types",0.14961659019037207,"[-0.23, 0.55]",0.19745276780760387
+day before the event,"slope across types, four priced types",0.2397849341856265,"[-0.24, 0.81]",0.2694262527781973
+day before the event,slope within four priced types,0.16443646751229074,"[0.02, 0.31]",0.07731454101288676
+day after the event,"implied, priced",0.5589549593988226,"[0.43, 0.69]",0.06545409234261713
+day after the event,"realized, priced",0.029130121533039108,"[-0.10, 0.17]",0.0689194521802248
+day after the event,"premium, priced",0.5298248378657834,"[0.34, 0.70]",0.0917731527756021
+day after the event,"implied, other",-0.0013660769461942349,"[-0.19, 0.21]",0.10213782397818034
+day after the event,"realized, other",-0.17292798916789645,"[-0.36, 0.01]",0.09597762154289127
+day after the event,"premium, other",0.17156191222170222,"[-0.03, 0.37]",0.10158567729116273
+day after the event,"premium, all",0.43038303721172294,"[0.28, 0.56]",0.0713079461362174
+day after the event,"realized, priced - other",0.20205811070093554,"[-0.00, 0.41]",0.10594742992974747
+day after the event,"slope across types, with placebo days",0.13944275486675056,"[-0.06, 0.39]",0.11471324790553067
+day after the event,"slope across types, seven types",0.41075376706984207,"[0.10, 0.76]",0.16600658120265566
+day after the event,"slope across types, five types",0.45228190045963584,"[-0.01, 0.99]",0.25188708774857865
+day after the event,"slope across types, four priced types",0.509420973461409,"[-0.14, 1.07]",0.30601409745439573
+day after the event,slope within four priced types,0.28044322766830265,"[0.14, 0.41]",0.06920366105520451
+"reaction day, no event on the eve","implied, priced",0.5422793040984334,"[0.41, 0.67]",0.06602986223971777
+"reaction day, no event on the eve","realized, priced",0.33294529142646323,"[0.14, 0.52]",0.09763160545022748
+"reaction day, no event on the eve","premium, priced",0.20933401267197024,"[-0.00, 0.44]",0.11238591826281533
+"reaction day, no event on the eve","implied, other",-0.05326536008297323,"[-0.18, 0.08]",0.06741197892594426
+"reaction day, no event on the eve","realized, other",-0.014117041010319808,"[-0.24, 0.22]",0.117566113949975
+"reaction day, no event on the eve","premium, other",-0.03914831907265341,"[-0.24, 0.16]",0.10152209271630373
+"reaction day, no event on the eve","premium, all",0.13874244115361126,"[-0.03, 0.31]",0.08636108112291273
+"reaction day, no event on the eve","realized, priced - other",0.347062332436783,"[0.05, 0.64]",0.15121761336816442
+"reaction day, no event on the eve","slope across types, with placebo days",0.4705348891131575,"[0.18, 0.80]",0.15768098948807552
+"reaction day, no event on the eve","slope across types, seven types",0.3381444512866446,"[-0.04, 0.72]",0.19655800037230856
+"reaction day, no event on the eve","slope across types, five types",0.1411473285521692,"[-0.45, 0.62]",0.2736160216395648
+"reaction day, no event on the eve","slope across types, four priced types",0.07974187165110476,"[-0.73, 0.74]",0.3694737164448063
+"reaction day, no event on the eve",slope within four priced types,0.44223308110332904,"[0.20, 0.67]",0.12307548678196119

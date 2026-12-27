@@ -1,0 +1,1 @@
+n 315  event minus placebo (normal-day units) -0.068 [-0.342, 0.201]

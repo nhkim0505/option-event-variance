@@ -1,0 +1,42 @@
+Expiries dropped for quote errors: 13 (2 days): {datetime.date(2025, 2, 19): 12, datetime.date(2025, 4, 10): 1}
+[1] Samsung final results
+day of the month 27 31 month [np.int32(1), np.int32(4), np.int32(7), np.int32(10)]
+dates one day before or after an FOMC decision 18 / 26
+ALL: n=26 placebo=626 median k 0.002/-0.204 p=0.0084 | implied 0.254 [0.07,0.45] realized 0.266 [-0.06,0.61] next day 0.569 [nan,nan] premium -0.012 [-0.39,0.36]
+without dates next to FOMC: n=8 placebo=485 median k -0.040/-0.155 p=0.1301 | implied 0.178 [-0.13,0.50] realized 0.258 [-0.31,0.90] next day 0.507 [nan,nan] premium -0.081 [-0.67,0.38]
+placebo eves in earnings weeks: n=26 placebo=96 median k 0.002/-0.162 p=0.0130 | implied 0.342 [0.18,0.52] realized 0.256 [-0.09,0.62] next day 0.651 [0.21,1.08] premium 0.086 [-0.32,0.49]
+placebo eves in earnings weeks, without dates next to FOMC: n=8 placebo=80 median k -0.040/-0.114 p=0.1480 | implied 0.253 [-0.00,0.51] realized 0.205 [-0.34,0.72] next day 0.601 [-0.16,1.77] premium 0.048 [-0.45,0.53]
+(reference) days without events in earnings weeks against other placebo eves: n=159 placebo=967 median k -0.184/-0.213 p=0.5103 | implied -0.068 [-0.17,0.02] realized 0.002 [-0.16,0.17] next day -0.034 [nan,nan] premium -0.070 [-0.22,0.07]
+
+[2] FOMC decisions by month
+January, April, July, October: n=19 placebo=237 median k -0.078/-0.260 p=0.0005 | implied 0.381 [0.12,0.67] realized 0.110 [-0.22,0.48] next day 0.399 [-0.01,0.85] premium 0.272 [-0.06,0.57]
+other meetings: n=35 placebo=413 median k 0.408/-0.256 p=0.0000 | implied 0.815 [0.61,1.04] realized 0.418 [0.12,0.76] next day 0.440 [0.10,0.81] premium 0.397 [0.09,0.65]
+U.S. three, without earnings weeks: n=203 placebo=901 median k 0.293/-0.240 p=0.0000 | implied 0.564 [0.45,0.68] realized 0.457 [0.29,0.62] next day 0.043 [nan,nan] premium 0.107 [-0.04,0.24]
+
+[3] Premium without subtracting placebo days (k - y)
+SPX NFP: 0.078 [-0.10,0.24]  mean on all placebo days -0.041
+SPX CPI: -0.008 [-0.24,0.21]  mean on all placebo days -0.041
+SPX FOMC: 0.320 [0.10,0.51]  mean on all placebo days -0.041
+SPX all three: 0.105 [-0.02,0.22]  mean on all placebo days -0.041
+KOSPI NFP: 0.448 [0.18,0.70]  mean on all placebo days 0.027
+KOSPI CPI: 0.165 [-0.10,0.43]  mean on all placebo days 0.027
+KOSPI FOMC: 0.089 [-0.35,0.47]  mean on all placebo days 0.027
+KOSPI all three: 0.272 [0.09,0.45]  mean on all placebo days 0.027
+
+[4] Pairs: main-text estimator in both markets, SPX with KOSPI maturities
+NFP: n=74 implied SPX 0.366 KOSPI 0.845 difference 0.478 [0.13,0.83] | realized, difference 0.060 [-0.22,0.36]
+CPI: n=74 implied SPX 0.695 KOSPI 0.474 difference -0.222 [-0.43,-0.02] | realized, difference -0.250 [-0.56,0.04]
+FOMC: n=34 implied SPX 1.199 KOSPI 0.221 difference -0.978 [-1.28,-0.66] | realized, difference -0.063 [-0.46,0.34]
+all three: n=182 implied SPX 0.656 KOSPI 0.577 difference -0.078 [-0.27,0.11] | realized, difference -0.089 [-0.27,0.09]
+
+[5] Slopes with type fixed effects: sensitivity
+ALL SPX realized on SPX implied 0.86 (0.13) KOSPI implied on SPX implied 0.57 (0.11) KOSPI realized on SPX implied 0.44 (0.17) KOSPI realized on KOSPI implied 0.51 (0.13) n=193
+without 2022 SPX realized on SPX implied 0.69 (0.13) KOSPI implied on SPX implied 0.43 (0.11) KOSPI realized on SPX implied 0.39 (0.16) KOSPI realized on KOSPI implied 0.54 (0.13) n=164
+without 2020 SPX realized on SPX implied 0.86 (0.13) KOSPI implied on SPX implied 0.64 (0.11) KOSPI realized on SPX implied 0.44 (0.17) KOSPI realized on KOSPI implied 0.50 (0.15) n=168
+without the top 5% of SPX implied SPX realized on SPX implied 0.74 (0.12) KOSPI implied on SPX implied 0.43 (0.13) KOSPI realized on SPX implied 0.53 (0.21) KOSPI realized on KOSPI implied 0.55 (0.13) n=183
+
+[6] Comparison without a fitted model: variance of the option that expires on the reaction day against the average daily
+    variance implied by the following expiries (up to eight trading days), minus one
+NFP: n=86 placebo=670 median 0.16 against -0.22, p=6.4e-19
+CPI: n=68 placebo=743 median 0.39 against -0.22, p=1.1e-20
+FOMC: n=53 placebo=350 median 0.26 against -0.24, p=1.8e-17

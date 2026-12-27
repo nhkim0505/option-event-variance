@@ -1,0 +1,16 @@
+Sample: 301 events, 820 placebo eves; implied volatility: 295 events
+                exp event_type   n  corr_k_klag  reliability   ols  ols_se     iv  iv_se  first_F  iv_p_eq0  iv_p_eq1
+realized on implied        ALL 301        0.728        0.912 0.394   0.088  0.539  0.134  164.558     0.000     0.001
+realized on implied        BOK  48        0.706        1.075 0.050   0.190  0.227  0.252   25.939     0.369     0.002
+realized on implied       FOMC  34        0.633        1.034 0.632   0.208  0.294  0.300   21.232     0.326     0.019
+realized on implied        CPI  66        0.584        0.808 0.342   0.247  0.706  0.490   16.502     0.150     0.549
+realized on implied        NFP  83        0.751        0.857 0.509   0.153  0.627  0.236   69.611     0.008     0.114
+realized on implied        SSG  29        0.810        1.100 0.124   0.156  0.197  0.156   50.868     0.205     0.000
+realized on implied        HYX  28        0.799        0.947 0.282   0.187  0.783  0.575   13.533     0.173     0.705
+IV change on theory        ALL 295        0.670        0.900 0.268   0.079  0.249  0.126   40.098     0.048     0.000
+IV change on theory        BOK  48        0.617        0.921 0.258   0.221 -0.718  0.678    8.590     0.290     0.011
+IV change on theory       FOMC  33        0.698        1.173 0.604   0.191  0.591  0.238   23.690     0.013     0.086
+IV change on theory        CPI  63        0.708        0.853 0.308   0.090  0.110  0.155   30.973     0.479     0.000
+IV change on theory        NFP  83        0.675        0.881 0.227   0.110  0.318  0.335    7.763     0.343     0.042
+IV change on theory        SSG  29        0.714        0.854 0.497   0.291  0.348  0.239   13.818     0.146     0.006
+IV change on theory        HYX  27        0.541        1.046 0.015   0.179  0.692  0.797    1.531     0.385     0.699

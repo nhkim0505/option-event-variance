@@ -1,0 +1,122 @@
+   sample                        grid   n  expiries  n1   n2  curvature  curvature_mean  noise  noise_equal  sd_placebo  iqr_placebo  median_placebo  negative_placebo   auc
+segment C Monthly + Thursday + Monday 149     3.128 1.0  4.0     49.675          52.845  3.386        0.814       1.271        0.899          -0.154             0.603 0.690
+segment C          Monthly + Thursday 149     2.128 2.0 20.0     56.000          59.712  4.711        1.105       1.365        1.044          -0.210             0.626 0.706
+segment C            Monthly + Monday 149     2.584 2.0  7.0     48.000          60.606  4.218        0.897       1.503        0.884          -0.041             0.543 0.630
+segment C                Monthly only 149     2.349 7.0 28.0    306.922         374.151 15.249        1.275       5.799        2.835           0.304             0.431 0.538
+   actual                   segment A 481     2.293 8.0 29.0    309.333         390.285 17.663        1.417       2.754        2.897          -0.646             0.644 0.561
+   actual                   segment B 170     2.135 2.0 21.0     73.524          67.091  4.864        1.113       1.545        0.818          -0.209             0.641 0.693
+   actual                   segment C 151     3.113 1.0  4.0     49.675          52.331  3.386        0.814       1.271        0.899          -0.154             0.603 0.693
+
+Table 1
+     grid  n1   n2  Gamma  Lambda
+segment A 8.0 29.0  232.0    15.6
+segment B 2.0 21.0   42.0     3.1
+segment C 1.0  4.0    4.0     1.9
+Placebo eves with daily variance rising throughout 0.40, falling throughout 0.20
+                             estimator  delta   n  recovered  recovered_raw   auc
+           Least squares, unrestricted   0.00 877      0.000          0.000 0.500
+           Least squares, unrestricted   0.10 877      0.098          0.100 0.542
+           Least squares, unrestricted   0.20 877      0.196          0.200 0.583
+           Least squares, unrestricted   0.35 877      0.344          0.350 0.643
+           Least squares, unrestricted   0.50 877      0.492          0.500 0.698
+           Least squares, unrestricted   0.75 877      0.738          0.750 0.776
+           Least squares, unrestricted   1.00 877      0.985          1.000 0.837
+           Least squares, non-negative   0.00 877      0.000          0.000 0.500
+           Least squares, non-negative   0.10 877      0.040          0.041 0.532
+           Least squares, non-negative   0.20 877      0.087          0.089 0.566
+           Least squares, non-negative   0.35 877      0.169          0.172 0.621
+           Least squares, non-negative   0.50 877      0.267          0.272 0.676
+           Least squares, non-negative   0.75 877      0.457          0.464 0.760
+           Least squares, non-negative   1.00 877      0.674          0.683 0.827
+                 Two shortest expiries   0.00 870      0.000          0.000 0.500
+                 Two shortest expiries   0.10 870      0.104          0.113 0.551
+                 Two shortest expiries   0.20 870      0.206          0.226 0.599
+                 Two shortest expiries   0.35 870      0.361          0.395 0.665
+                 Two shortest expiries   0.50 870      0.515          0.565 0.722
+                 Two shortest expiries   0.75 870      0.774          0.847 0.794
+                 Two shortest expiries   1.00 870      1.032          1.130 0.846
+Segment C: Monthly + Thursday + Monday   0.00 401      0.000          0.000 0.500
+Segment C: Monthly + Thursday + Monday   0.10 401      0.098          0.100 0.542
+Segment C: Monthly + Thursday + Monday   0.20 401      0.196          0.200 0.582
+Segment C: Monthly + Thursday + Monday   0.35 401      0.344          0.350 0.641
+Segment C: Monthly + Thursday + Monday   0.50 401      0.492          0.500 0.695
+Segment C: Monthly + Thursday + Monday   0.75 401      0.739          0.750 0.774
+Segment C: Monthly + Thursday + Monday   1.00 401      0.986          1.000 0.837
+         Segment C: Monthly + Thursday   0.00 401      0.000          0.000 0.500
+         Segment C: Monthly + Thursday   0.10 401      0.097          0.099 0.534
+         Segment C: Monthly + Thursday   0.20 401      0.194          0.198 0.567
+         Segment C: Monthly + Thursday   0.35 401      0.340          0.347 0.614
+         Segment C: Monthly + Thursday   0.50 401      0.487          0.495 0.659
+         Segment C: Monthly + Thursday   0.75 401      0.732          0.743 0.726
+         Segment C: Monthly + Thursday   1.00 401      0.978          0.991 0.783
+           Segment C: Monthly + Monday   0.00 398      0.000          0.000 0.500
+           Segment C: Monthly + Monday   0.10 398      0.098          0.100 0.537
+           Segment C: Monthly + Monday   0.20 398      0.197          0.201 0.572
+           Segment C: Monthly + Monday   0.35 398      0.344          0.351 0.623
+           Segment C: Monthly + Monday   0.50 398      0.492          0.501 0.669
+           Segment C: Monthly + Monday   0.75 398      0.737          0.752 0.734
+           Segment C: Monthly + Monday   1.00 398      0.983          1.003 0.788
+               Segment C: Monthly only   0.00 401      0.000          0.000 0.500
+               Segment C: Monthly only   0.10 401      0.105          0.109 0.514
+               Segment C: Monthly only   0.20 401      0.209          0.219 0.527
+               Segment C: Monthly only   0.35 401      0.366          0.383 0.545
+               Segment C: Monthly only   0.50 401      0.523          0.547 0.563
+               Segment C: Monthly only   0.75 401      0.784          0.820 0.594
+               Segment C: Monthly only   1.00 401      1.045          1.093 0.623
+                             estimator  delta  events  mean_test  rank_test
+           Least squares, unrestricted   0.00      30     0.0360     0.0500
+           Least squares, unrestricted   0.00      80     0.0425     0.0525
+           Least squares, unrestricted   0.20      30     0.3280     0.4720
+           Least squares, unrestricted   0.20      80     0.6510     0.8025
+           Least squares, unrestricted   0.35      30     0.7570     0.8715
+           Least squares, unrestricted   0.35      80     0.9820     0.9980
+           Least squares, unrestricted   0.50      30     0.9670     0.9940
+           Least squares, unrestricted   0.50      80     1.0000     1.0000
+           Least squares, non-negative   0.00      30     0.0115     0.0495
+           Least squares, non-negative   0.00      80     0.0230     0.0520
+           Least squares, non-negative   0.20      30     0.1075     0.3985
+           Least squares, non-negative   0.20      80     0.2635     0.6885
+           Least squares, non-negative   0.35      30     0.3030     0.8100
+           Least squares, non-negative   0.35      80     0.6970     0.9960
+           Least squares, non-negative   0.50      30     0.7125     0.9795
+           Least squares, non-negative   0.50      80     0.9845     1.0000
+                 Two shortest expiries   0.00      30     0.0215     0.0520
+                 Two shortest expiries   0.00      80     0.0340     0.0530
+                 Two shortest expiries   0.20      30     0.2665     0.5875
+                 Two shortest expiries   0.20      80     0.5530     0.9020
+                 Two shortest expiries   0.35      30     0.6765     0.9305
+                 Two shortest expiries   0.35      80     0.9605     1.0000
+                 Two shortest expiries   0.50      30     0.9325     0.9955
+                 Two shortest expiries   0.50      80     0.9995     1.0000
+Segment C: Monthly + Thursday + Monday   0.00      30     0.0375     0.0470
+Segment C: Monthly + Thursday + Monday   0.00      80     0.0450     0.0500
+Segment C: Monthly + Thursday + Monday   0.20      30     0.3565     0.4190
+Segment C: Monthly + Thursday + Monday   0.20      80     0.6345     0.7375
+Segment C: Monthly + Thursday + Monday   0.35      30     0.7815     0.8425
+Segment C: Monthly + Thursday + Monday   0.35      80     0.9845     0.9935
+Segment C: Monthly + Thursday + Monday   0.50      30     0.9670     0.9845
+Segment C: Monthly + Thursday + Monday   0.50      80     1.0000     1.0000
+         Segment C: Monthly + Thursday   0.00      30     0.0435     0.0450
+         Segment C: Monthly + Thursday   0.00      80     0.0515     0.0565
+         Segment C: Monthly + Thursday   0.20      30     0.2790     0.3140
+         Segment C: Monthly + Thursday   0.20      80     0.4715     0.5725
+         Segment C: Monthly + Thursday   0.35      30     0.6000     0.6865
+         Segment C: Monthly + Thursday   0.35      80     0.8765     0.9385
+         Segment C: Monthly + Thursday   0.50      30     0.8490     0.9035
+         Segment C: Monthly + Thursday   0.50      80     0.9930     0.9985
+           Segment C: Monthly + Monday   0.00      30     0.0400     0.0430
+           Segment C: Monthly + Monday   0.00      80     0.0350     0.0415
+           Segment C: Monthly + Monday   0.20      30     0.2525     0.3885
+           Segment C: Monthly + Monday   0.20      80     0.4530     0.6405
+           Segment C: Monthly + Monday   0.35      30     0.5470     0.7470
+           Segment C: Monthly + Monday   0.35      80     0.8320     0.9565
+           Segment C: Monthly + Monday   0.50      30     0.8165     0.9235
+           Segment C: Monthly + Monday   0.50      80     0.9850     0.9995
+               Segment C: Monthly only   0.00      30     0.0185     0.0520
+               Segment C: Monthly only   0.00      80     0.0335     0.0490
+               Segment C: Monthly only   0.20      30     0.0290     0.1155
+               Segment C: Monthly only   0.20      80     0.0760     0.1710
+               Segment C: Monthly only   0.35      30     0.0640     0.1950
+               Segment C: Monthly only   0.35      80     0.1320     0.3240
+               Segment C: Monthly only   0.50      30     0.0955     0.3075
+               Segment C: Monthly only   0.50      80     0.2340     0.5285

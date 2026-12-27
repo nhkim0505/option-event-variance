@@ -1,0 +1,51 @@
+[1] Slope of realized on implied excess variance
+window                   day before the event   reaction day  day after the event  reaction day, k estimated one day earlier
+n_event                                   253            315                  263                                        301
+n_placebo                                 820            877                  876                                        820
+events                                  0.207          0.429                0.313                                      0.318
+events_ci                        [0.08, 0.34]   [0.23, 0.61]         [0.17, 0.45]                               [0.16, 0.46]
+placebo                                 0.267          0.288                0.195                                      0.131
+placebo_ci                       [0.19, 0.33]   [0.20, 0.36]         [0.11, 0.27]                               [0.06, 0.19]
+across_types                            0.077          0.534                0.139                                      0.538
+across_types_ci                 [-0.16, 0.34]   [0.26, 0.81]        [-0.06, 0.40]                               [0.23, 0.87]
+events_minus_placebo                    -0.06           0.14                0.118                                      0.187
+events_minus_placebo_ci         [-0.19, 0.08]  [-0.06, 0.32]        [-0.05, 0.30]                               [0.03, 0.34]
+    slope across types: reaction day - day before 0.46 [0.13, 0.78]
+    slope across types: reaction day - day after  0.39 [0.05, 0.70]
+[2] Slope across event types
+    without one type: {'BOK': 0.52, 'FOMC': 0.51, 'CPI': 0.51, 'NFP': 0.6, 'SSG': 0.57, 'SSF': 0.54, 'HYX': 0.53}
+    without one year: {2019: 0.56, 2020: 0.57, 2021: 0.58, 2022: 0.53, 2023: 0.44, 2024: 0.46, 2025: 0.58, 2026: 0.56}
+    first-stage F 14.3, jackknife instrumental-variable estimate 0.55
+[3] Alternative regressions
+    Johannes et al., zero on placebo days: a 1.50 [1.07, 1.88], e (events) 0.41 [0.24, 0.58]
+    with the placebo intercept: a 1.20 [0.93, 1.42], e (events) 0.44 [0.25, 0.62], e (placebo) 0.35 [0.24, 0.41]
+        difference 0.09 [-0.08, 0.28]
+    Dubinsky et al., k only: k 0.44 [0.25, 0.63]
+    Dubinsky et al., with volatility: k 0.44 [0.26, 0.63], log a -0.02 [-0.52, 0.33], log RV22 0.04 [-0.27, 0.48]
+    k instrumented by its previous-day value: events 0.54 [0.26, 0.85] (n=301), placebo 0.24 [0.13, 0.33] (n=820)
+[4] Means by event type, resampling events only (cross-check of Table 6)
+    FOMC  n= 34 implied 0.22 [0.02, 0.44] realized 0.47 [0.10, 0.89] premium -0.25 [-0.67, 0.11]
+    NFP   n= 83 implied 0.79 [0.58, 1.01] realized 0.40 [0.14, 0.69] premium 0.39 [0.12, 0.66]
+    CPI   n= 76 implied 0.45 [0.26, 0.66] realized 0.30 [0.05, 0.60] premium 0.15 [-0.14, 0.42]
+    SSG   n= 29 implied 0.67 [0.37, 0.96] realized 0.24 [0.01, 0.49] premium 0.43 [0.06, 0.78]
+    HYX   n= 28 implied 0.24 [-0.10, 0.64] realized 0.25 [-0.09, 0.66] premium -0.01 [-0.45, 0.43]
+    SSF   n= 13 implied 0.26 [-0.02, 0.52] realized -0.20 [-0.39, 0.01] premium 0.46 [0.05, 0.84]
+    BOK   n= 52 implied -0.07 [-0.20, 0.09] realized -0.10 [-0.23, 0.05] premium 0.03 [-0.15, 0.20]
+    ALL   n=315 implied 0.42 [0.33, 0.52] realized 0.25 [0.13, 0.37] premium 0.17 [0.05, 0.30]
+    premium, block bootstrap: winsorized 0.17 [0.02, 0.33]
+    premium, block bootstrap: not winsorized 0.01 [-0.28, 0.24]
+    premium, block bootstrap: not winsorized, without the two largest placebo eves 0.08 [-0.15, 0.28]
+[5] Event variance on the eve and after the event, same expiries
+       event_type   n   eve        eve_ci  after      after_ci  after_net  after_net_ci  change     change_ci  realized  change_minus_realized change_minus_realized_ci
+              NFP  83  1.02  [0.76, 1.30]   0.59  [0.34, 0.85]       0.40  [0.15, 0.63]    0.43  [0.21, 0.64]      0.42                   0.01            [-0.43, 0.40]
+              SSG  28  0.59  [0.20, 0.96]   0.39  [0.15, 0.65]       0.28  [0.02, 0.53]    0.19 [-0.06, 0.44]      0.24                  -0.05            [-0.40, 0.29]
+              CPI  61  0.52  [0.24, 0.80]  -0.03 [-0.17, 0.13]      -0.21 [-0.42, 0.02]    0.55  [0.31, 0.77]      0.38                   0.16            [-0.22, 0.58]
+             FOMC  23  0.02 [-0.39, 0.33]   0.02 [-0.25, 0.24]      -0.27 [-0.66, 0.03]   -0.00 [-0.28, 0.22]      0.61                  -0.61           [-1.21, -0.08]
+              HYX  25  0.27 [-0.22, 0.85]   0.48  [0.05, 0.94]       0.34 [-0.01, 0.77]   -0.21 [-0.50, 0.06]      0.28                  -0.50           [-0.99, -0.04]
+              SSF  13  0.61  [0.07, 1.15]   0.75  [0.29, 1.24]       0.84  [0.39, 1.34]   -0.14 [-0.50, 0.23]     -0.20                   0.06            [-0.44, 0.54]
+              BOK  39 -0.05 [-0.40, 0.33]   0.12 [-0.26, 0.52]       0.14 [-0.21, 0.54]   -0.17 [-0.44, 0.09]     -0.05                  -0.12            [-0.48, 0.26]
+Four priced types 195  0.68  [0.51, 0.85]   0.30  [0.17, 0.45]       0.11 [-0.06, 0.29]    0.38  [0.24, 0.50]      0.40                  -0.02            [-0.27, 0.23]
+    placebo days: persistence of k 0.61 [0.54, 0.67], effect of realized variance on k 0.47 [0.34, 0.59] (n=824)
+[6] Reaction-day slopes without winsorizing
+    all days               events 0.53 [0.24, 0.83], placebo 0.21 [0.15, 0.29], difference 0.32 [0.02, 0.63]
+    without 5 August 2024  events 0.44 [0.22, 0.62], placebo 0.21 [0.15, 0.29], difference 0.23 [-0.00, 0.41]

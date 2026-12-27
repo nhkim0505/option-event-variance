@@ -1,0 +1,7 @@
+Expiries dropped for quote errors: 13 (2 days): {datetime.date(2025, 2, 19): 12, datetime.date(2025, 4, 10): 1}
+SPX slope: events 0.80 [0.61, 1.01], placebo 0.69 [0.53, 0.87], difference 0.11 [-0.14, 0.34], n=223/901
+NFP SPX slope for events 0.69 n 86
+CPI SPX slope for events 0.94 n 83
+FOMC SPX slope for events 0.71 n 54
+SPX placebo eves: share k>0 0.24, mean k -0.189; events: share k>0 0.65
+mean number of expiries with N<=30: S1 15.6, S2 26.1

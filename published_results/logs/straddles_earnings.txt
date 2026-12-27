@@ -1,0 +1,8 @@
+B+C earnings 70 | matched on N -6.5 [-12.5, -0.8] | not on N -5.9 [-12.0, -0.0] | segment only -5.6 [-11.8, 0.4] | >=10 placebo 54 -7.7 [-15.2, -0.6] | raw -7.7 [-13.9, -1.8]
+B+C HYX 28 | matched on N -10.2 [-20.9, -0.4] | not on N -9.5 [-20.3, 0.4] | segment only -9.1 [-20.2, 1.1] | >=10 placebo 26 -10.2 [-22.1, -0.1] | raw -11.3 [-22.5, -1.1]
+B+C SSF 13 | matched on N -2.2 [-10.3, 5.8] | not on N 0.8 [-7.5, 8.4] | segment only 0.6 [-7.5, 7.5] | >=10 placebo 5 -5.5 [-23.6, 14.6] | raw -1.7 [-9.3, 5.0]
+B+C SSG 29 | matched on N -4.7 [-14.4, 4.2] | not on N -5.5 [-15.8, 4.0] | segment only -5.0 [-15.3, 4.6] | >=10 placebo 23 -5.4 [-17.1, 5.2] | raw -6.9 [-16.9, 2.4]
+A earnings 102 | matched on N 4.7 [2.0, 7.4] | not on N 1.5 [-0.5, 3.4] | segment only 1.6 [-0.3, 3.5] | >=10 placebo 52 -2.0 [-4.7, 0.4] | raw 1.9 [-0.1, 3.7]
+A HYX 34 | matched on N -2.0 [-4.2, -0.0] | not on N -1.2 [-3.5, 0.8] | segment only -1.6 [-3.9, 0.4] | >=10 placebo 25 -0.0 [-1.5, 1.6] | raw -0.9 [-3.3, 1.1]
+A SSF 29 | matched on N -1.4 [-5.7, 2.5] | not on N -0.3 [-4.1, 3.3] | segment only -0.2 [-4.2, 3.4] | >=10 placebo 20 -3.8 [-8.7, 0.9] | raw 0.2 [-3.8, 3.7]
+A SSG 39 | matched on N 15.0 [10.1, 19.4] | not on N 5.3 [1.5, 8.5] | segment only 5.7 [2.0, 8.8] | >=10 placebo 7 -4.0 [-17.4, 4.8] | raw 5.6 [2.0, 8.8]
